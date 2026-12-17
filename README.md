@@ -3,6 +3,16 @@ Driver-Based Financial Planning &amp; Executive Performance Analysis
 
 View-Only Model (Google Sheets): https://docs.google.com/spreadsheets/d/18n6vxnIcwhgJ9zdCV0_b5v4IeoBYBlg3uhyGDpm3fnk/edit?usp=sharing
 
+## Executive Dashboard
+
+### KPIs & Revenue Drivers
+![SaaS Executive Dashboard Top](assets/SaaS%20Executive%20Dashboard%20Top.png)
+
+### Margins & Profitability Impact
+![SaaS Executive Dashboard Bottom](assets/SaaS%20Executive%20Dashboard%20Bottom.png)
+
+---
+
 ## Business Question 
 
 Why is subscription revenue declining despite strong gross margins, and which operational levers matter most for restoring sustainable growth and profitability?
@@ -68,16 +78,6 @@ This project demonstrates how FP&A teams translate operating data into **decisio
 *Screenshots reflect the executive review and decision-support layers of the model.  
 The full underlying model is available via the view-only Google Sheet link above.*
 
-
-## Executive Dashboard
-
-### KPIs & Revenue Drivers
-![SaaS Executive Dashboard Top](assets/SaaS%20Executive%20Dashboard%20Top.png)
-
-### Margins & Profitability Impact
-![SaaS Executive Dashboard Bottom](assets/SaaS%20Executive%20Dashboard%20Bottom.png)
-
----
 
 ## Core Model Drivers
 
