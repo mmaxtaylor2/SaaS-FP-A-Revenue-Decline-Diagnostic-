@@ -1,10 +1,10 @@
-# SaaS FP&A Revenue Decline Diagnostic: Methodology
+# SaaS Growth Diagnostic: Methodology
 
 The full write-up behind the [README](README.md): framework, assumptions, outputs and screenshots.
 
 ## Business Question 
 
-Why is subscription revenue declining despite strong gross margins, and which operational levers matter most for restoring sustainable growth and profitability?
+Why does growth keep slowing even though the company adds the same number of customers every month, and which levers matter most for restoring growth?
 
 This project examines whether revenue deterioration is driven by customer churn dynamics, insufficient new customer acquisition, or internal cost structure decisions — and how FP&A teams should diagnose and respond.
 
@@ -37,19 +37,18 @@ All outputs are linked dynamically to underlying operating assumptions to ensure
 
 Customer growth and churn are modeled as primary revenue drivers
 Subscription revenue represents the core economic engine of the business
-Gross margins remain structurally strong (~80%), consistent with mature SaaS models
 Operating expenses are partially fixed, creating operating leverage risk as revenue slows
 
 Assumptions are designed to reflect realistic SaaS economics rather than best-case outcomes.
 
 ## Key Findings 
 
-Revenue decline is driven primarily by **sustained customer churn exceeding new customer adds**, rather than pricing or demand collapse
-Gross margins remain strong (~80%), indicating the revenue issue is not cost-of-delivery related
-EBITDA margins deteriorate as fixed operating expenses grow faster than revenue
-Subscription revenue remains the dominant revenue driver, with services providing limited offset
+Growth slows because **churn grows with the customer base while new adds stay flat at 300 a month**. Churn rises from 250 customers in month 1 to 293 by month 37
+Net adds shrink from 70 a month to about 30, so MRR growth slows from 0.67% a month to 0.26%
+At 2.5% monthly churn and 0.2% reactivation, the base levels off around 13,000 customers. Growth past that point has to come from lower churn, more new customers or higher prices
+Operating expenses step up with the hiring plan faster than revenue grows, so losses widen over the forecast
 
-These results suggest the revenue problem is structural and customer-driven, not temporary or purely macro-related.
+These results suggest the slowdown is structural and customer-driven, not temporary.
 
 ## Decision Implications 
 
