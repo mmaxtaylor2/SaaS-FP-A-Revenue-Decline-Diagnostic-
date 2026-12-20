@@ -14,7 +14,14 @@ I built a driver-based model of a SaaS company with 10,000 customers on three pr
 - **The base levels off around 13,000 customers.** That's where churn plus reactivations cancel out 300 new adds a month. Beyond that, more growth has to come from lower churn, more new customers or higher prices
 - So the first lever to pull is retention. Every 0.5 point cut in monthly churn raises that ceiling by about 3,600 customers
 
-**How it works:** customer movement (new, churned, reactivated) drives customers by tier, tier pricing drives MRR, and expansion and contraction get added on top. ARR, the P&L, working capital and cash flow all link back to the assumptions tab, and a scenario tab switches between base, upside and downside.
+**What it means for cash**
+- **Costs grow faster than revenue.** Monthly operating expenses go from $910K to $1.38M as the hiring plan adds staff, while revenue only reaches $570K
+- **At this plan, cash runs out in month 2** and the model ends about $21.7M short, even after two $3M raises. The Funding Schedule tab shows the gap so the plan can be resized
+
+![Revenue vs. operating costs](assets/pl_trend.png)
+![Ending cash](assets/cash_runway.png)
+
+**How it works:** customer movement (new, churned, reactivated) drives customers by tier, tier pricing drives MRR, and expansion and contraction get added on top. ARR, the P&L, working capital, cash flow and a balance sheet that balances every month all link back to the assumptions tab, and a scenario tab switches between base, upside and downside.
 
 **Notes:** full framework and model screenshots: [METHODOLOGY.md](METHODOLOGY.md).
 

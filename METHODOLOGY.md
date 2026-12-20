@@ -61,21 +61,12 @@ This project demonstrates how FP&A teams translate operating data into **decisio
 
 ---
 
-## Appendix: Model Screenshots 
+## Appendix: Charts
 
-*Screenshots reflect the executive review and decision-support layers of the model.  
-The full underlying model is available via the view-only Google Sheet link above.*
+*Built from the view-only Google Sheet linked above.*
 
-## Core Model Drivers
+![Revenue vs. operating costs](assets/pl_trend.png)
 
-### Assumptions
-![SaaS Assumptions](assets/SaaS%20Assumptions.png)
+![Ending cash](assets/cash_runway.png)
 
-### Customer & ARR Build
-![SaaS Customer ARR Build](assets/SaaS%20Customer%20ARR%20Build.png)
-
-### Operating Margin (P&L)
-![SaaS Operating Model P&L](assets/SaaS%20Operating%20Model%20(P&L).png)
-
-### Scenario Analysis
-![SaaS Scenario Analysis](assets/SaaS%20Scenario%20Analysis%20.png)
+![Customer growth](assets/customer_growth.png)
