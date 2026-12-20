@@ -15,8 +15,9 @@ I built a driver-based model of a SaaS company with 10,000 customers on three pr
 - So the first lever to pull is retention. Every 0.5 point cut in monthly churn raises that ceiling by about 3,600 customers
 
 **What it means for cash**
-- **Costs grow faster than revenue.** Monthly operating expenses go from $910K to $1.38M as the hiring plan adds staff, while revenue only reaches $570K
-- **At this plan, cash runs out in month 2** and the model ends about $21.7M short, even after two $3M raises. The Funding Schedule tab shows the gap so the plan can be resized
+- **The company starts with 41 people on about $5.9M of annual revenue** and loses about $137K a month, a 28% EBITDA loss
+- **Hiring adds cost faster than revenue grows.** Monthly operating expenses go from $495K to $815K while revenue only reaches $570K, so the monthly loss widens to about $390K
+- **The $500K opening cash plus two $3M raises last until May 2027.** Covering the rest of the plan takes about $3.0M more, or slowing the hiring plan
 
 ![Revenue vs. operating costs](assets/pl_trend.png)
 ![Ending cash](assets/cash_runway.png)
