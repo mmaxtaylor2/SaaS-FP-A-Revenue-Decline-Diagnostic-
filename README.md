@@ -1,8 +1,6 @@
 # SaaS Growth Diagnostic
 
-**Skills:** Google Sheets · driver-based planning · SaaS metrics (MRR, ARR, churn, NRR) · cohort roll-forward · scenario analysis
-
-**Keywords:** Driver-based planning · Three-statement model · SaaS metrics · Cash runway · Scenario planning
+**Skills:** Google Sheets · driver-based planning · SaaS metrics (MRR, ARR, churn, NRR) · cohort roll-forward · scenario analysis · three-statement model · cash runway
 
 I built a driver-based model of a SaaS company with 10,000 customers on three pricing tiers to answer one question: why does growth keep slowing even though the company adds the same number of customers every month?
 
